@@ -1,0 +1,5 @@
+﻿  ServerAppDlg.cpp
+C:\Users\teen0\OneDrive\바탕 화면\LAN_TEST\Server\ServerApp\ServerApp\ServerAppDlg.cpp(218,11): warning C4101: 'pMsg' :참조되지 않은 지역 변수입니다.
+  (소스 파일 '/ServerAppDlg.cpp'을(를) 컴파일하는 중)
+  
+  ServerApp.vcxproj -> C:\Users\teen0\OneDrive\바탕 화면\LAN_TEST\Server\ServerApp\x64\Debug\ServerApp.exe
